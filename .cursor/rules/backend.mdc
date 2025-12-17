@@ -1,0 +1,61 @@
+---
+description: Backend development rules for Next.js API routes and MySQL database
+globs: backend/**/*, server/**/*, api/**/*, **/api/**/*
+---
+
+# Backend Rules
+
+## Code Standards
+- All code and comments must be written in English
+- Use TypeScript for all backend code
+- Follow RESTful API design principles
+- Implement proper error handling and logging
+
+## Next.js API Routes
+- Use Next.js API routes for backend endpoints
+- Implement proper HTTP status codes
+- Use proper request/response validation
+- Handle CORS appropriately for Solana wallet interactions
+
+## Database (MySQL)
+- Use connection pooling for database connections
+- Implement proper SQL injection prevention (use parameterized queries)
+- Create proper database migrations
+- Use transactions for operations that require atomicity
+- Implement proper error handling for database operations
+
+## Security
+- **Always use HTTPS** for all API requests
+- Implement proper authentication and authorization
+- Validate and sanitize all input data
+- Never expose database credentials in code (use environment variables)
+- Implement rate limiting for API endpoints
+- Use secure session management
+
+## Data Models
+- Store transaction metadata in MySQL
+- Track bond purchases, coupon payments, and listings
+- Maintain proper relationships between entities
+- Implement proper indexing for performance
+
+## API Design
+- Use consistent naming conventions for endpoints
+- Return proper JSON responses with consistent structure
+- Implement proper error responses with meaningful messages
+- Document API endpoints (consider OpenAPI/Swagger)
+
+## Error Handling
+- Implement comprehensive error handling
+- Log errors appropriately (without exposing sensitive data)
+- Return user-friendly error messages
+- Handle database connection errors gracefully
+
+## Testing
+- Create unit tests for API endpoints (but do not auto-execute)
+- Test database operations and transactions
+- Test error handling scenarios
+
+## Environment Configuration
+- Use environment variables for all configuration
+- Never commit sensitive data (credentials, keys) to version control
+- Use different configurations for development, staging, and production

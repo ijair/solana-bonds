@@ -1,0 +1,46 @@
+---
+description: General project rules that apply to all parts of the codebase
+globs: "**/*"
+---
+
+# General Project Rules
+
+## Code Standards
+- All code and comments must be written in English
+- Follow consistent code formatting (use formatters like Prettier, rustfmt)
+- Maintain clean and readable code structure
+- Use meaningful variable and function names
+
+## File Organization
+- All `.md` files except `plan-solana-bonos.md` must be placed in the `./docs` directory
+- Frontend and backend must be in separate, well-identified directories
+  - Frontend directory should be clearly named (e.g., `frontend/`, `client/`, `web/`)
+  - Backend directory should be clearly named (e.g., `backend/`, `server/`, `api/`)
+- Blockchain programs should be in a clearly identified directory (e.g., `programs/`, `anchor/`)
+
+## Security
+- Use security protocols for all requests (HTTPS, authentication, etc.)
+- Never commit sensitive data (API keys, private keys, passwords) to version control
+- Use environment variables for all configuration
+- Implement proper input validation and sanitization
+
+## Testing
+- Unit tests should be created but not automatically executed
+- Write tests for critical functionality
+- Maintain test coverage for important features
+
+## CLI Interface
+- The project's CLI should offer an interactive menu interface for commands
+- Provide clear help text and error messages
+- Implement proper command validation
+
+## Documentation
+- Keep documentation up to date
+- Document complex logic and algorithms
+- Maintain API documentation
+- Update README files when project structure changes
+
+## Version Control
+- Write clear and descriptive commit messages
+- Use meaningful branch names
+- Follow consistent branching strategy

@@ -1,0 +1,55 @@
+---
+description: Frontend development rules for Next.js, React, TypeScript, and Tailwind CSS
+globs: frontend/**/*, client/**/*, web/**/*
+---
+
+# Frontend Rules
+
+## Code Standards
+- All code and comments must be written in English
+- Use TypeScript for all files (`.ts`, `.tsx`)
+- Follow React best practices and hooks conventions
+- Use functional components with hooks (avoid class components)
+
+## Styling
+- **Tailwind CSS version 3.0** must be used for styling
+- Use Tailwind utility classes instead of custom CSS when possible
+- Follow mobile-first responsive design principles
+- Maintain consistent spacing and color schemes using Tailwind config
+
+## Next.js Specific
+- Use Next.js App Router (if using Next.js 13+)
+- Implement proper SEO with metadata API
+- Use Next.js Image component for optimized images
+- Implement proper error boundaries and loading states
+- Use Server Components when appropriate, Client Components when needed
+
+## Solana Integration
+- Use `@solana/wallet-adapter-react` for wallet connections
+- Integrate Phantom Wallet for user interactions
+- Create reusable wallet connection components
+- Handle transaction signing and confirmation properly
+- Implement proper error handling for Solana transactions
+
+## Component Structure
+- Create reusable components in a `components/` directory
+- Use proper TypeScript interfaces/types for props
+- Implement proper loading and error states
+- Follow atomic design principles when organizing components
+
+## File Organization
+- Pages should be in `pages/` or `app/` directory (depending on Next.js version)
+- Components should be in `components/` directory
+- Client libraries should be in `lib/` or `utils/` directory
+- Types/interfaces should be in `types/` directory
+
+## Security
+- Never expose private keys or sensitive data in frontend code
+- Use environment variables for API endpoints and public keys
+- Validate all user inputs before sending to backend
+- Implement proper authentication checks before wallet operations
+
+## Testing
+- Create unit tests for components (but do not auto-execute)
+- Test wallet connection flows
+- Test transaction handling and error cases

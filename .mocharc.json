@@ -1,0 +1,7 @@
+{
+  "require": "ts-node/register",
+  "extension": ["ts"],
+  "spec": "programs/**/*.test.ts",
+  "timeout": 10000
+}
+

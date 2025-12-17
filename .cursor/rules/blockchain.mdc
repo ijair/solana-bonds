@@ -1,0 +1,63 @@
+---
+description: Blockchain development rules for Solana programs using Rust and Anchor framework
+globs: programs/**/*, anchor/**/*, **/*.rs, **/Anchor.toml
+---
+
+# Blockchain Rules
+
+## Code Standards
+- All code and comments must be written in English
+- Use Rust best practices and conventions
+- Follow Anchor framework patterns and conventions
+- Use proper error handling with Anchor error types
+
+## Anchor Framework
+- Use Anchor framework for Solana program development
+- Follow Anchor's account structure and constraints
+- Use proper seeds and PDAs (Program Derived Addresses)
+- Implement proper account validation and security checks
+
+## Program Structure
+- Organize instructions in separate modules
+- Use proper account structs with Anchor attributes
+- Implement proper access control and authorization
+- Use proper error types for different failure scenarios
+
+## Security
+- Validate all account inputs and constraints
+- Implement proper checksums and signatures
+- Prevent reentrancy attacks
+- Validate PDA derivations
+- Check account ownership and permissions
+
+## SPL Tokens
+- Use SPL token standard for stablecoins and bonds
+- Implement proper token transfers and escrow
+- Handle token accounts correctly
+- Validate token mint and account ownership
+
+## Instructions
+- Implement clear and well-documented instructions:
+  - `initialize_listing` - Initialize bond listings
+  - `purchase_bonds` - Handle bond purchases
+  - `cancel_listing` - Cancel active listings
+  - `update_price` - Update bond prices
+  - `add_bonds_to_list` - Add bonds to existing listings
+- Each instruction should have proper validation and error handling
+
+## Accounts (PDAs)
+- Use PDAs for bond listings and escrow accounts
+- Implement proper seed derivation
+- Maintain account state correctly
+- Handle account initialization and closure
+
+## Testing
+- Create unit tests for Anchor programs (but do not auto-execute)
+- Test all instructions and edge cases
+- Test error scenarios and validation
+- Use Solana test validator for local testing
+
+## Deployment
+- Use proper program deployment procedures
+- Maintain program upgradeability considerations
+- Document program IDs and addresses
