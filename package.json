@@ -29,6 +29,7 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.3",
+    "@solana/spl-token": "^0.4.14",
     "@types/chai": "^4.3.14",
     "@types/node": "^22.5.5",
     "@types/react": "^19.0.0",
@@ -42,5 +43,18 @@
     "tailwindcss": "^3.4.7",
     "ts-mocha": "^10.0.0",
     "typescript": "^5.5.4"
+  },
+  "overrides": {
+    "qrcode.react": {
+      "react": "$react",
+      "react-dom": "$react-dom"
+    },
+    "react-qr-reader": {
+      "react": "$react",
+      "react-dom": "$react-dom"
+    },
+    "use-sync-external-store": {
+      "react": "$react"
+    }
   }
 }
